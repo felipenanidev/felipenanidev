@@ -2,7 +2,7 @@
   <img src="assets/banner.png" width="100%" alt="Felipe Nani: back-end com Python, vindo de 6 anos de animação 3D">
 </p>
 
-Desenvolvedor back-end Python em formação, vindo de 6 anos de animação 3D para games e séries (Overwatch, Lino/Disney+).
+Desenvolvedor back-end Python em formação, vindo da animação 3D para games e séries.
 
 Estudo com um roteiro próprio, do básico ao avançado: Python, SQL, APIs REST, testes, Docker e AWS. Os projetos que saem dele vão sendo publicados aqui, com README e histórico de commits.
 
