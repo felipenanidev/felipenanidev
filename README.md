@@ -1,6 +1,6 @@
 <img src="./assets/banner.gif" width="100%" alt="Banner em pixel art: Felipe Nani, back-end Python. Ele aparece de costas, digitando no computador, e as tecnologias que estuda vão surgindo na faixa de cima. Às vezes ele toma um gole de café, às vezes vira pra câmera e sorri."/>
 
-Desenvolvedor back-end Python júnior, vindo da animação 3D e do desenvolvimento de jogos.
+Desenvolvedor back-end Python júnior, vindo da animação 3D e desenvolvimento de jogos.
 
 Estudo com um roteiro próprio e com a mentoria do [Antônio Carlos](https://github.com/acnaweb), do básico ao avançado: Python, SQL, APIs REST, testes, Docker e AWS. Os projetos que saem desse estudo vão sendo publicados aqui, com README e histórico de commits.
 
